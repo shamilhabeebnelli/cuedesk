@@ -9,7 +9,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "MIT",
+  "license": "Fork-and-Use License (permission required to modify)",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@vue/compiler-sfc": "^3.5.46",
