@@ -4,7 +4,7 @@
 
 A small local subtitle review desk built with Vue. Open an SRT, optionally open a local video, move through cues, and record what needs another look in your subtitle editor.
 
-**Free, no account, no hosted service.** The bundled `cuedesk.html` runs locally. It has no analytics, external fonts, or runtime network requests. Vue is bundled with its Fork-and-Use License (permission required to modify) notice.
+**Free, no account, no hosted service.** The bundled `cuedesk.html` runs locally. It has no analytics, external fonts, or runtime network requests. Vue is bundled with its MIT notice.
 
 ## Use
 
